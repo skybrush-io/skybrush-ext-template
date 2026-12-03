@@ -4,11 +4,11 @@ version = "1.0.0"
 description = "{{ extension_description }}"
 authors = [{ name = "{{ user_name }}", email = "{{ user_email }}" }]
 license = "MIT"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = []
 
 [dependency-groups]
-dev = ["flockwave-server>=2.52.0"]
+dev = ["flockwave-server>=2.64.0"]
 
 [project.entry-points."skybrush.server.ext"]
 # Change the key below to the name of the extension that you want to use in
@@ -41,5 +41,5 @@ url = "https://pypi.fury.io/skybrush/"
 flockwave-server = { index = "fury" }
 
 [build-system]
-requires = ["uv_build>=0.12,<0.13"]
+requires = ["uv_build>=0.13,<0.14"]
 build-backend = "uv_build"
